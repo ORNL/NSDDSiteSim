@@ -1,5 +1,8 @@
 # Lane Simulator
 
+> [!IMPORTANT]
+> **Active Development Notice:** This test simulator supports [ORNL/oscar](https://github.com/ORNL/oscar), an open-source research and development project from Oak Ridge National Laboratory (ORNL) that is **still under active development**. It is intended strictly for non-operational simulation and testing; please report OSCAR-related issues via [ORNL/oscar Issues](https://github.com/ORNL/oscar/issues).
+
 A unified simulation platform that combines IP camera (RTSP) and radiation portal monitor (RPM) simulation into a single application with a web-based management interface. Designed to run as a systemd service inside a Proxmox LXC container.
 
 ---
